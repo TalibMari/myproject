@@ -1,0 +1,111 @@
+{
+  "vehicles": [
+    {
+      "title": "Yellow HiAce Ambulance",
+      "image": "Aman-ambulance-karachi-1.webp",
+      "description": "Provided with facilities to meet critical needs of serious patients. ICU/ICCU needs are met properly. Available 24/7.",
+      "price": 1000,
+      "oldPrice": 2000,
+      "location": "Saddar",
+      "type": "A/C",
+      "equipment": "ICU"
+    },
+    {
+      "title": "Gray HiAce Ambulance",
+      "image": "Aman-ambulance-karachi-2.webp",
+      "description": "Provided with facilities to meet critical needs of serious patients. ICU/ICCU needs are met properly. Available 24/7.",
+      "price": 2000,
+      "oldPrice": 2500,
+      "location": "Shah-rah-e-Faisal",
+       "type": "A/C",
+      "equipment": "ICU"
+    },
+    {
+      "title": "White HiAce Ambulance",
+      "image": "Aman-ambulance-karachi-3.webp",
+      "description": "Provided with facilities to meet critical needs of serious patients. ICU/ICCU needs are met properly. Available 24/7.",
+      "price": 3000,
+      "oldPrice": 3500,
+      "location": "DHA",
+       "type": "Non-A/C",
+      "equipment": "ICU"
+    },
+    {
+      "title": "Advanced Life Support Ambulance",
+      "image": "well maintained.webp",
+      "description": "Equipped with advanced life support systems and staffed with paramedics for critical care transport.",
+      "price": 3500,
+      "oldPrice": 4000,
+      "location": "Clifton",
+       "type": "NON AC",
+      "equipment": "ICCU"
+    },
+    {
+      "title": "Neonatal Ambulance",
+      "image": "professional staff.webp",
+      "description": "Specialized ambulance for newborns with incubators and pediatric life support equipment.",
+      "price": 4000,
+      "oldPrice": 4500,
+      "location": "Korangi",
+       "type": "ICU",
+      "equipment": "ICU"
+    }
+  ],
+  "gallery": [
+    "gallery4.jpg",
+    "gallery5.webp",
+    "gallery6 (1).jpeg",
+    "gallery6 (2).jpeg",
+    "gallery.jpg",
+    "gallery1.jpg",
+    "ambulance.jpg",
+    "gallery3.jpg",
+    "ambulance-team.jpg",
+    "emergency-equipment.jpg",
+    "hospital-arrival.jpg",
+    "medical-staff.jpg"
+  ],
+  "services": [
+  {
+    "icon": "bi-heart-pulse",
+    "title": "Cardiac Care",
+    "text": "Equipped with cutting-edge cardiac monitoring systems for continuous heart health assessment."
+  },
+  {
+    "icon": "bi-activity",
+    "title": "Medical Aid",
+    "text": "Our trained medical professionals deliver critical treatment before reaching the hospital."
+  },
+  {
+    "icon": "bi-hospital",
+    "title": "Emergency Response",
+    "text": "Rapid and reliable emergency services with a fleet of fully equipped ambulances."
+  },
+  {
+    "icon": "bi-bag-plus",
+    "title": "First Response",
+    "text": "Trained team administering comprehensive first aid during transport."
+  },
+  {
+    "icon": "bi-truck",
+    "title": "Patient Transport",
+    "text": "Safe and comfortable transport services for non-emergency patients to clinics and hospitals."
+  },
+  {
+    "icon": "bi-tools",
+    "title": "Equipment Rental",
+    "text": "Provision of medical equipment rental services for hospitals and events."
+  },
+  {
+    "icon": "bi-person-plus",
+    "title": "Doctor On Call",
+    "text": "Experienced doctors available on-call for home or on-site medical support in emergencies."
+  },
+  {
+    "icon": "bi-phone-vibrate",
+    "title": "24/7 Helpline",
+    "text": "Round-the-clock helpline to respond to emergency requests or general medical inquiries."
+  }
+ 
+]
+}
